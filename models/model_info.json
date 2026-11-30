@@ -1,0 +1,178 @@
+{
+  "selected_model": "Logistic Regression",
+  "selection_criterion": "Highest 5-fold CV F1 on training set",
+  "rows": 250,
+  "training_rows": 200,
+  "test_rows": 50,
+  "positive_records": 115,
+  "negative_records": 135,
+  "features": [
+    "digital_literacy",
+    "software_proficiency",
+    "data_analysis_skills",
+    "technical_problem_solving",
+    "overall_technical_skills",
+    "communication_skills",
+    "teamwork_skills",
+    "critical_thinking",
+    "leadership_skills",
+    "time_management",
+    "field_of_study",
+    "degree_classification",
+    "internship_completed",
+    "experience_duration",
+    "professional_certification",
+    "practical_projects",
+    "extracurricular_activities",
+    "internship_sector"
+  ],
+  "category_options": {
+    "field_of_study": [
+      "Accounting",
+      "Agricultural Economics",
+      "Agricultural Science",
+      "Architecture",
+      "Banking and Finance",
+      "Biochemistry",
+      "Business Administration",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "Electrical/Electronic Engineering",
+      "English Language",
+      "Estate Management",
+      "Geology",
+      "Law",
+      "Marketing",
+      "Mass Communication",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Medical Laboratory Science",
+      "Medicine and Surgery",
+      "Microbiology",
+      "Nursing Science",
+      "Pharmacy",
+      "Physics",
+      "Political Science",
+      "Psychology",
+      "Public Administration",
+      "Sociology",
+      "Statistics"
+    ],
+    "degree_classification": [
+      "First Class",
+      "Other",
+      "Pass",
+      "Second Class Lower",
+      "Second Class Upper",
+      "Third Class"
+    ],
+    "internship_completed": [
+      "No",
+      "Yes"
+    ],
+    "experience_duration": [
+      "3\u20136 months",
+      "7\u201312 months",
+      "Less than 3 months",
+      "More than 12 months",
+      "None"
+    ],
+    "professional_certification": [
+      "No",
+      "Yes"
+    ],
+    "practical_projects": [
+      "No",
+      "Yes"
+    ],
+    "extracurricular_activities": [
+      "No",
+      "Yes"
+    ],
+    "internship_sector": [
+      "Agriculture",
+      "Banking",
+      "Construction",
+      "Education",
+      "Engineering",
+      "Healthcare",
+      "Hospitality",
+      "ICT",
+      "Insurance",
+      "Legal",
+      "Manufacturing",
+      "Media",
+      "Not Applicable",
+      "Oil and Gas",
+      "Professional Services",
+      "Public Sector",
+      "Real Estate",
+      "Retail",
+      "Telecommunications"
+    ]
+  },
+  "results": [
+    {
+      "model": "Logistic Regression",
+      "cv_accuracy": 0.575,
+      "cv_f1": 0.51,
+      "test_accuracy": 0.64,
+      "test_precision": 0.609,
+      "test_recall": 0.609,
+      "test_f1": 0.609,
+      "confusion_matrix": [
+        [
+          18,
+          9
+        ],
+        [
+          9,
+          14
+        ]
+      ]
+    },
+    {
+      "model": "Decision Tree",
+      "cv_accuracy": 0.535,
+      "cv_f1": 0.488,
+      "test_accuracy": 0.64,
+      "test_precision": 0.667,
+      "test_recall": 0.435,
+      "test_f1": 0.526,
+      "confusion_matrix": [
+        [
+          22,
+          5
+        ],
+        [
+          13,
+          10
+        ]
+      ]
+    },
+    {
+      "model": "Random Forest",
+      "cv_accuracy": 0.57,
+      "cv_f1": 0.473,
+      "test_accuracy": 0.58,
+      "test_precision": 0.545,
+      "test_recall": 0.522,
+      "test_f1": 0.533,
+      "confusion_matrix": [
+        [
+          17,
+          10
+        ],
+        [
+          11,
+          12
+        ]
+      ]
+    }
+  ],
+  "limitations": "Exploratory research model; low cross-validation scores, single-institution sample, self-reported inputs. Not an employment guarantee. The data source has been described by the user as a 2025 UNN student survey reused with permission; independent provenance and sampling details were not verified."
+}
